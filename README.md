@@ -22,7 +22,7 @@
 * **Cyberdeck UI v2.0:** Desain futuristik responsif dengan palet warna neon cyan/pink, efek glitch, dan transisi halus.
 * **Interactive Showcase:** Menampilkan profil, keahlian (*Fullstack, AI & Cybersecurity*), daftar proyek, serta dokumentasi praktik keamanan web.
 * **Built-in Audio Player:** Pemutar musik interaktif lengkap dengan kontrol *play/pause*, *progress bar*, dan pengaturan volume.
-* **Zero-Framework & Ringan:** Dibangun murni dengan HTML5, CSS3, dan Vanilla JavaScript sehingga cepat dimuat di GitHub Pages.
+* **AI-Ready Workflow:** Dilengkapi konfigurasi agent instructions (`AGENTS.md`) dan skill otomatisasi penambahan item portofolio.
 
 ---
 
@@ -30,13 +30,18 @@
 
 <pre>
 Portofolio-CyberPunk/
-├── index.html          # Struktur halaman utama & konten profil
-├── css/
-│   └── style.css       # Styling tema Cyberdeck, animasi glitch & responsivitas
-├── js/
-│   └── script.js       # Logika interaktif, data proyek, & kontrol audio player
-├── CNAME               # Konfigurasi custom domain (rappzx.my.id)
-└── README.md           # Dokumentasi repositori
+├── .agent/
+│   └── skills/
+│       └── add-portfolio-item/   # Workflow & skill otomatisasi tambah proyek
+├── audio/                        # Aset file audio/musik latar
+├── css/                          # Stylesheet tema Cyberdeck & animasi glitch
+├── docs/                         # Dokumentasi teknis & keamanan
+├── img/                          # Aset gambar, thumbnail proyek & ikon
+├── js/                           # Logika interaktif, data proyek & audio player
+├── AGENTS.md                     # Panduan & aturan konteks untuk AI coding agent
+├── CNAME                         # Konfigurasi custom domain (rappzx.my.id)
+├── README.md                     # Dokumentasi utama repositori
+└── index.html                    # Halaman utama portofolio
 </pre>
 
 ---
@@ -44,8 +49,8 @@ Portofolio-CyberPunk/
 ## 🛠️ Kustomisasi Cepat
 
 * **Ubah Identitas Hero (`index.html`):** Edit elemen judul utama (`data-text` dan teks nama) serta subjudul pada bagian header.
-* **Tambah Proyek & Keahlian (`js/script.js` / `index.html`):** Sesuaikan daftar proyek, tag teknologi, dan ikon keahlian sesuai kebutuhan.
-* **Ganti Musik Latar (`index.html`):** Arahkan atribut `src` pada elemen `<audio id="audio-player">` ke file `.mp3` lokal maupun URL eksternal.
+* **Tambah Proyek & Keahlian (`js/` & `img/`):** Tambahkan aset gambar ke folder `img/` dan perbarui daftar proyek atau keahlian pada file di dalam `js/` (atau gunakan skill `.agent/skills/add-portfolio-item`).
+* **Ganti Musik Latar (`audio/` & `index.html`):** Simpan file audio baru ke folder `audio/` lalu sesuaikan path `src` pada elemen `<audio id="audio-player">`.
 
 ---
 
