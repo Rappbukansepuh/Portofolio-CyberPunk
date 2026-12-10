@@ -1,94 +1,58 @@
-# Situs Portofolio Cyberpunk (Versi Statis)
+<!-- ================= BANNER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:07090e,50:161e31,100:00f0ff&text=CYBERDECK%20PORTFOLIO&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=RAPDING%20%7C%20CYBER%20SECURITY%20-%20AI%20-%20FULLSTACK&descSize=15&descAlignY=66&animation=fadeIn" width="100%" />
+</p>
 
-Situs portofolio interaktif profesional dengan tema cyberpunk yang menampilkan efek neon, animasi glitch, dan elemen interaktif. Situs ini mencakup informasi profil pribadi, showcase proyek, bagian keahlian, pengakuan partner, dan pemutar musik interaktif.
+<p align="center">
+  <a href="https://rappzx.my.id">
+    <img src="https://img.shields.io/badge/LIVE_SITE-rappzx.my.id-00F0FF?style=for-the-badge&logo=googlechrome&logoColor=black" />
+  </a>
+  <img src="https://img.shields.io/badge/VERSION-v2.0_Cyberdeck-FF2A6D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STACK-HTML_%7C_CSS_%7C_JS-161E31?style=for-the-badge" />
+</p>
 
-## Fitur
-
-- Desain bertema Cyberpunk dengan warna neon, efek glitch, dan UI futuristik
-- Desain responsif yang terlihat bagus di semua perangkat
-- Pemutar musik canggih dengan kontrol putar/jeda, volume, dan bar kemajuan
-- Navigasi scrolling halus dengan elemen animasi
-- UI modern dan bersih dengan estetika cyberpunk
-- Efek animasi untuk pengalaman yang lebih menarik
-
-## Cara Penggunaan
-
-1. Buka file `index.html` di browser Anda
-2. Navigasikan dengan menu di bagian atas 
-3. Jelajahi berbagai bagian: Beranda, Tentang, Proyek, Keahlian, dan Partner
-4. Gunakan pemutar musik di bagian bawah kanan layar
-
-## Struktur File
-
-```
-├── index.html          # File HTML utama
-├── css/
-│   └── style.css       # Stylesheet situs
-├── js/
-│   └── script.js       # Kode JavaScript untuk interaktivitas
-└── README.md           # Dokumentasi
-```
-
-## Cara Penyesuaian
-
-### Informasi Profil
-
-Untuk mengubah informasi profil, cari dan edit bagian berikut di `index.html`:
-
-```html
-<h1 class="hero-title glitch" data-text="VyzeCode">VyzeCode</h1>
-<h2 class="hero-subtitle">Pengembang Digital Futuristik</h2>
-```
-
-### Proyek
-
-Tambahkan proyek baru dengan menyalin template berikut dan menempatkannya di dalam div `projects-grid`:
-
-```html
-<div class="project-card animate-fade-in">
-    <div class="project-image">
-        <img src="URL_GAMBAR_ANDA" alt="Nama Proyek">
-    </div>
-    <div class="project-content">
-        <h3 class="project-title">Nama Proyek</h3>
-        <p class="project-description">Deskripsi proyek Anda.</p>
-        <div class="project-tech">
-            <span class="tech-tag" style="background-color: rgba(59, 130, 246, 0.1); color: rgb(59, 130, 246);">Teknologi1</span>
-            <span class="tech-tag" style="background-color: rgba(34, 197, 94, 0.1); color: rgb(34, 197, 94);">Teknologi2</span>
-        </div>
-        <a href="#" class="project-link">Lihat Proyek</a>
-    </div>
-</div>
-```
-
-### Keahlian
-
-Tambahkan keahlian baru dengan menyalin template berikut dan menempatkannya di dalam div `skills-container`:
-
-```html
-<div class="language-item animate-fade-in" style="background-color: rgba(WARNA_RGB, 0.1);">
-    <div class="language-icon" style="color: rgb(WARNA_RGB);">
-        <i class="CLASS_ICON_FONTAWESOME"></i>
-    </div>
-    <div class="language-name" style="color: rgb(WARNA_RGB);">NAMA_KEAHLIAN</div>
-</div>
-```
-
-### Musik
-
-Untuk mengubah musik latar, ubah atribut `src` pada tag audio:
-
-```html
-<audio id="audio-player" preload="metadata">
-    <source id="audio-source" src="URL_FILE_AUDIO_ANDA" type="audio/mpeg">
-    Browser Anda tidak mendukung pemutaran audio.
-</audio>
-```
-
-## Lisensi
-
-Kode sumber tersedia untuk penggunaan pribadi dan komersial. Kredit tidak diperlukan tetapi sangat dihargai.
+<p align="center">
+  <i>「サイバーパンクの世界へようこそ」 — Situs portofolio interaktif bertema Cyberdeck dengan efek neon, animasi glitch, terminal/security showcase, dan pemutar musik bawaan.</i>
+</p>
 
 ---
 
-Dibuat dengan ❤️ menggunakan HTML, CSS & JavaScript
+## ⚡ Fitur Utama
+
+* **Cyberdeck UI v2.0:** Desain futuristik responsif dengan palet warna neon cyan/pink, efek glitch, dan transisi halus.
+* **Interactive Showcase:** Menampilkan profil, keahlian (*Fullstack, AI & Cybersecurity*), daftar proyek, serta dokumentasi praktik keamanan web.
+* **Built-in Audio Player:** Pemutar musik interaktif lengkap dengan kontrol *play/pause*, *progress bar*, dan pengaturan volume.
+* **Zero-Framework & Ringan:** Dibangun murni dengan HTML5, CSS3, dan Vanilla JavaScript sehingga cepat dimuat di GitHub Pages.
+
+---
+
+## 📂 Struktur Proyek
+
+<pre>
+Portofolio-CyberPunk/
+├── index.html          # Struktur halaman utama & konten profil
+├── css/
+│   └── style.css       # Styling tema Cyberdeck, animasi glitch & responsivitas
+├── js/
+│   └── script.js       # Logika interaktif, data proyek, & kontrol audio player
+├── CNAME               # Konfigurasi custom domain (rappzx.my.id)
+└── README.md           # Dokumentasi repositori
+</pre>
+
+---
+
+## 🛠️ Kustomisasi Cepat
+
+* **Ubah Identitas Hero (`index.html`):** Edit elemen judul utama (`data-text` dan teks nama) serta subjudul pada bagian header.
+* **Tambah Proyek & Keahlian (`js/script.js` / `index.html`):** Sesuaikan daftar proyek, tag teknologi, dan ikon keahlian sesuai kebutuhan.
+* **Ganti Musik Latar (`index.html`):** Arahkan atribut `src` pada elemen `<audio id="audio-player">` ke file `.mp3` lokal maupun URL eksternal.
+
+---
+
+## 🌐 Live Deployment
+
+Dihosting menggunakan **GitHub Pages** dengan HTTPS aktif di **[rappzx.my.id](https://rappzx.my.id)**.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:161e31,100:07090e&height=100&section=footer" width="100%" />
+</p>
